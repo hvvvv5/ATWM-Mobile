@@ -6,7 +6,7 @@ plugins {
 android {
     namespace = "dev.atwm.tilingwm"
     compileSdk = 35
-    buildToolsVersion = "35.0.0"
+    buildToolsVersion = "35.0.1"
 
     defaultConfig {
         applicationId = "dev.atwm.tilingwm"
